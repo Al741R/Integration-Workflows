@@ -1,0 +1,16 @@
+[
+  {
+    "record": {
+      "student_id": "1004",
+      "full_name": "",
+      "program": "bsit",
+      "year_level": "1",
+      "email": "noemail",
+      "status": "enrolled"
+    },
+    "errors": [
+      "Missing full_name",
+      "Invalid email format"
+    ]
+  }
+]
